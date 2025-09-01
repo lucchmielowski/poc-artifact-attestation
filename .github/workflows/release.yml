@@ -86,9 +86,9 @@ jobs:
           sbom-path: ${{ steps.build-and-push.outputs.sbom-path }}
 
       - name: Sign image with Sigstore
-        uses: sigstore/cosign-installer@v4
+        uses: sigstore/cosign-installer@d58896d6a1865668819e1d91763c7751a165e159 # v3.9.2
         with:
-          cosign-release: 'v2.1.1'
+          cosign-release: 'v2.5.3'
 
       - name: Sign the published container image
         env:
